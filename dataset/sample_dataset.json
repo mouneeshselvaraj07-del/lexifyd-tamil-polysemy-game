@@ -1,0 +1,46 @@
+[
+{"input_word":"படி","identified_context":"Verb: read","generated_challenge":"அவன் தினமும் புத்தகம் ___.","correct_answer":"படிக்கிறான்"},
+{"input_word":"படி","identified_context":"Stair","generated_challenge":"கோவிலின் ___ மிகவும் உயரமாக இருந்தது.","correct_answer":"படி"},
+
+{"input_word":"கல்","identified_context":"Stone","generated_challenge":"சிற்பி ___ சிலையாக செதுக்கியார்.","correct_answer":"கல்லை"},
+{"input_word":"கல்","identified_context":"Learn","generated_challenge":"நாம் தினமும் புதிய விஷயங்களை ___ வேண்டும்.","correct_answer":"கற்க"},
+
+{"input_word":"ஆறு","identified_context":"River","generated_challenge":"மீனவர் ___ மீன் பிடித்தார்.","correct_answer":"ஆற்றில்"},
+{"input_word":"ஆறு","identified_context":"Number","generated_challenge":"அவனிடம் ___ புத்தகங்கள் உள்ளன.","correct_answer":"ஆறு"},
+
+{"input_word":"பால்","identified_context":"Milk","generated_challenge":"குழந்தை தினமும் ___ குடிக்கிறது.","correct_answer":"பால்"},
+{"input_word":"பால்","identified_context":"Side","generated_challenge":"அவன் என் ___ நின்றான்.","correct_answer":"பால்"},
+
+{"input_word":"கால்","identified_context":"Leg","generated_challenge":"அவனுக்கு ___ காயம் ஏற்பட்டது.","correct_answer":"காலில்"},
+{"input_word":"கால்","identified_context":"Quarter","generated_challenge":"அவன் ___ மணி நேரம் காத்திருந்தான்.","correct_answer":"கால்"},
+
+{"input_word":"மாலை","identified_context":"Evening","generated_challenge":"நாம் ___ நேரத்தில் நடைப்பயிற்சி செல்லலாம்.","correct_answer":"மாலை"},
+{"input_word":"மாலை","identified_context":"Garland","generated_challenge":"அவர் தேவிக்கு ___ அணிவித்தார்.","correct_answer":"மாலையை"},
+
+{"input_word":"அடி","identified_context":"Foot","generated_challenge":"அவனின் ___ காயம் ஏற்பட்டது.","correct_answer":"அடியில்"},
+{"input_word":"அடி","identified_context":"Hit","generated_challenge":"அவன் பந்தை பலமாக ___.","correct_answer":"அடித்தான்"},
+
+{"input_word":"பார்","identified_context":"See","generated_challenge":"இந்த புத்தகத்தை ___.","correct_answer":"பார்"},
+{"input_word":"பார்","identified_context":"Earth","generated_challenge":"இந்த ___ வளமானது.","correct_answer":"பார்"},
+
+{"input_word":"கண்","identified_context":"Eye","generated_challenge":"அவளின் ___ மிகவும் அழகாக உள்ளது.","correct_answer":"கண்"},
+{"input_word":"கண்","identified_context":"Water spring","generated_challenge":"மலையில் ஒரு ___ உள்ளது.","correct_answer":"கண்"},
+
+{"input_word":"மரம்","identified_context":"Tree","generated_challenge":"பூங்காவில் பெரிய ___ உள்ளது.","correct_answer":"மரம்"},
+{"input_word":"மரம்","identified_context":"Wood","generated_challenge":"இந்த மேசை ___ கொண்டு செய்யப்பட்டு உள்ளது.","correct_answer":"மரம்"},
+
+{"input_word":"தலை","identified_context":"Head","generated_challenge":"அவனின் ___ வலி அதிகமாக உள்ளது.","correct_answer":"தலை"},
+{"input_word":"தலை","identified_context":"Leader","generated_challenge":"அவர் குழுவின் ___ ஆக தேர்ந்தெடுக்கப்பட்டார்.","correct_answer":"தலை"},
+
+{"input_word":"வீடு","identified_context":"House","generated_challenge":"அவன் புதிய ___ கட்டினார்.","correct_answer":"வீடு"},
+{"input_word":"வீடு","identified_context":"Liberation","generated_challenge":"சிலர் ஆன்மிக ___ தேடுகிறார்கள்.","correct_answer":"வீடு"},
+
+{"input_word":"நாடு","identified_context":"Country","generated_challenge":"இந்த ___ மிகவும் அழகானது.","correct_answer":"நாடு"},
+{"input_word":"நாடு","identified_context":"Seek","generated_challenge":"அவன் உண்மையை ___ முயற்சிக்கிறான்.","correct_answer":"நாடு"},
+
+{"input_word":"காசு","identified_context":"Money","generated_challenge":"அவனிடம் நிறைய ___ உள்ளது.","correct_answer":"காசு"},
+{"input_word":"காசு","identified_context":"Coin","generated_challenge":"பழைய ___ அருங்காட்சியகத்தில் உள்ளது.","correct_answer":"காசு"},
+
+{"input_word":"பாதி","identified_context":"Half","generated_challenge":"அவன் ___ வேலை முடித்தான்.","correct_answer":"பாதி"},
+{"input_word":"பாதி","identified_context":"Middle","generated_challenge":"படத்தின் ___ பகுதியில் சண்டை உள்ளது.","correct_answer":"பாதி"}
+]
